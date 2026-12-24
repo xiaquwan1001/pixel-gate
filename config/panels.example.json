@@ -1,0 +1,33 @@
+{
+  "_comment": "Example panel configuration. Panel names are neutral placeholders; replace the ref paths with your own reference frames and regions with your own layout boxes (design space 1280x720).",
+  "design_size": [1280, 720],
+  "fixtures_dir": "fixtures/out",
+  "thresholds": "config/thresholds.example.json",
+  "panels": {
+    "main_menu": {
+      "ref": "fixtures/out/main_menu_ref_2560x1440.png",
+      "ref_full_frame": true,
+      "regions": "main=0,88,1096,632;side=1096,0,184,720"
+    },
+    "panel_a": {
+      "ref": "fixtures/out/panel_a_ref_2560x1440.png",
+      "ref_full_frame": true,
+      "regions": "main=0,88,1096,632;side=1096,0,184,720"
+    },
+    "panel_b": {
+      "ref": "fixtures/out/panel_b_ref_2560x1440.png",
+      "ref_full_frame": true,
+      "regions": "main=0,88,1096,632;side=1096,0,184,720"
+    },
+    "settings": {
+      "ref": "fixtures/out/settings_ref_2560x1440.png",
+      "ref_full_frame": true,
+      "regions": "main=0,88,1096,632;side=1096,0,184,720"
+    },
+    "dialog": {
+      "ref": "fixtures/out/dialog_ref_2560x1440.png",
+      "ref_full_frame": true,
+      "regions": "main=0,88,1096,632;side=1096,0,184,720"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_comment": "Example gate thresholds calibrated on the synthetic fixtures in fixtures/out. Replace with thresholds measured on your own reference frames.",
+  "ssim_min": 0.98,
+  "max_diff_ratio": 0.02,
+  "diff_pixel_threshold": 12,
+  "min_region_area": 16,
+  "max_bboxes": null,
+  "max_phash_distance": null,
+  "regions": {
+    "side": {
+      "ssim_min": 0.98,
+      "max_diff_ratio": 0.02
+    }
+  }
+}
